@@ -1289,6 +1289,97 @@ button { font: inherit; color: inherit; }
         '100,000 ÷ 40,000 is two and a half, so about two and a half times round the Earth.'
       ],
       takeaway: 'A small daily habit, multiplied by the days in a lifetime, becomes a very large number.'
+    },
+    {
+      kind: 'Estimation', minutes: 2,
+      tease: 'If one hair never stopped growing, how long would it get?',
+      question: 'Hair on your head grows about 1 cm a month. Suppose a single hair kept growing at that rate for 80 years, without ever falling out or being cut. Roughly how long would it be?',
+      options: ['1 metre', '10 metres', '100 metres', '1 kilometre'],
+      answer: 1,
+      steps: [
+        '80 years is 80 × 12 = 960 months.',
+        'At 1 cm a month, that is 960 cm.',
+        '960 cm is 9.6 m, so roughly 10 metres.'
+      ],
+      takeaway: 'Turn the time into the same unit as the rate, then multiply.'
+    },
+    {
+      kind: 'Logic', minutes: 2,
+      tease: 'Thirty pupils, twelve months. What can you be sure of?',
+      question: 'A class has 30 pupils, and you know nothing about their birthdays. What is the largest number that makes this sentence certain to be true: <q>At least ___ pupils were born in the same month.</q>',
+      options: ['2', '3', '4', '5'],
+      answer: 1,
+      steps: [
+        'If no month had 3 pupils, each of the 12 months would have at most 2, which is only 24 pupils.',
+        'There are 30, so some month must have at least 3.',
+        'You cannot be sure of 4: six months with 3 pupils and six months with 2 makes 30, and no month has 4.'
+      ],
+      takeaway: 'If there are more things than boxes times the most each box can hold, some box must hold more.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 2,
+      tease: 'Stick users fall more often. Do the sticks cause it?',
+      question: 'A study of older people finds that those who use a walking stick have more falls than those who do not. A headline says: <q>Walking sticks cause falls.</q> What is the strongest reason to doubt the headline?',
+      options: ['The study would need at least a million people', 'People who are already unsteady on their feet are the ones most likely to use a stick', 'Falls are too rare to study', 'Walking sticks come in different lengths'],
+      answer: 1,
+      steps: [
+        'The study shows that stick users fall more. It does not show which came first.',
+        'People are usually given a stick because they are unsteady or have fallen before.',
+        'So unsteadiness can explain both the stick and the falls, and the stick may even be preventing some falls.'
+      ],
+      takeaway: 'When two things go together, ask whether the second could be causing the first.'
+    },
+    {
+      kind: 'Probability', minutes: 3,
+      tease: 'Two socks in the dark. Are your odds of a pair as good as they seem?',
+      question: 'A drawer holds 4 red socks and 4 black socks. In the dark, you take out two socks at random. What is the chance they are the same colour?',
+      options: ['1 in 4', '3 in 7', '1 in 2', '4 in 7'],
+      answer: 1,
+      steps: [
+        'Whatever colour the first sock is, 7 socks are left in the drawer.',
+        'Only 3 of those 7 match it, because the fourth sock of that colour is already in your hand.',
+        'So the chance of a matching pair is 3 in 7, a little under a half.'
+      ],
+      takeaway: 'Taking one item out changes what is left, so the second draw has different odds from the first.'
+    },
+    {
+      kind: 'Logic', minutes: 4,
+      tease: 'A clock that runs fast. When will it be right again?',
+      question: 'A wall clock with an ordinary 12-hour face gains 3 minutes every hour. You set it to the right time at noon on a Monday. When will it next show the right time?',
+      options: ['Midnight that Monday', 'Noon on the Tuesday', 'Noon on the Thursday of the following week', 'Never, because it is always ahead'],
+      answer: 2,
+      steps: [
+        'A 12-hour face looks right again once the clock is exactly 12 hours ahead, because the hands are then back in the right place.',
+        '12 hours is 720 minutes. At 3 minutes an hour, gaining that takes 720 ÷ 3 = 240 hours.',
+        '240 hours is 10 days, and 10 days after a Monday is the Thursday of the following week, at noon.'
+      ],
+      takeaway: 'On a clock face, being 12 hours out looks exactly the same as being right.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 3,
+      tease: 'Sales doubled. Does the picture agree?',
+      question: 'A leaflet says a bakery sold twice as much flour this year as last year. It shows last year as a picture of a bag, and this year as the same bag drawn twice as tall and twice as wide. How many times as much space does the new bag take up on the page?',
+      options: ['Twice as much', 'Three times as much', 'Four times as much', 'Eight times as much'],
+      answer: 2,
+      steps: [
+        'Doubling the height doubles the area of the picture. Doubling the width doubles it again.',
+        '2 × 2 = 4, so the new bag covers four times the space of the old one.',
+        'Readers judge a picture by how much space it fills, so the leaflet makes a doubling look like a fourfold rise.'
+      ],
+      takeaway: 'When a picture is stretched in two directions to show a number, its area grows much faster than the number.'
+    },
+    {
+      kind: 'Probability', minutes: 2,
+      tease: 'Two tickets, two prizes, a hundred in the hat. How good are your chances?',
+      question: 'A raffle sells 100 tickets and you hold 2 of them. Two different winning tickets are drawn at random. Roughly what is the chance that you win at least one prize?',
+      options: ['About 2 in 100', 'About 4 in 100', 'About 8 in 100', 'About 40 in 100'],
+      answer: 1,
+      steps: [
+        'Start with the chance of winning nothing.',
+        'The first draw misses both your tickets with chance 98 in 100. The second, from the 99 tickets left, misses them with chance 97 in 99.',
+        '98/100 × 97/99 is about 0.96, so the chance of at least one prize is about 0.04, or 4 in 100.'
+      ],
+      takeaway: 'When the chances are small, they roughly add up: 2 tickets and 2 prizes in 100 gives about 4 in 100.'
     }
   ];
 
