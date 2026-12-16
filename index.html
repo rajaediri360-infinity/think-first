@@ -1473,6 +1473,98 @@ button { font: inherit; color: inherit; }
         'Each grain takes up about one cubic millimetre, counting the gaps around it, so the bottle holds about a million grains.'
       ],
       takeaway: 'To count small things in a big space, divide the space by the room each small thing takes up.'
+    },
+    {
+      kind: 'Estimation', minutes: 2,
+      tease: 'Two hours a day on a phone. What does that come to over 60 years?',
+      question: 'Someone looks at their phone for 2 hours a day, every day for 60 years. Put all that time together, day and night without a break. Roughly how long does it come to?',
+      options: ['5 years', '8 years', '12 years', '20 years'],
+      answer: 0,
+      steps: [
+        'There are 24 hours in a day, so 2 hours is one twelfth of every day.',
+        'One twelfth of every day, kept up for 60 years, is one twelfth of 60 years.',
+        '60 ÷ 12 = 5, so it comes to 5 whole years.'
+      ],
+      takeaway: 'For a daily habit, find what fraction of the day it takes, then take that fraction of the whole period.'
+    },
+    {
+      kind: 'Logic', minutes: 2,
+      tease: 'Twenty seconds to climb from floor 1 to floor 3. How long to floor 9?',
+      question: 'In a tall building, every floor is the same height above the one below. Walking up the stairs at a steady pace, you take 20 seconds to get from floor 1 to floor 3. At the same pace, how long does it take to get from floor 1 to floor 9?',
+      options: ['40 seconds', '60 seconds', '80 seconds', '90 seconds'],
+      answer: 2,
+      steps: [
+        'From floor 1 to floor 3 you climb 2 flights, not 3. That takes 20 seconds, so each flight takes 10 seconds.',
+        'From floor 1 to floor 9 you climb 8 flights.',
+        '8 × 10 = 80 seconds. The tempting answer of 60 comes from counting floors instead of the gaps between them.'
+      ],
+      takeaway: 'Check whether you should be counting the points or the gaps between them.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 2,
+      tease: 'Pay is at a record high. So is everyone better off?',
+      question: 'Over five years, typical pay in a town rose from £30,000 to £33,000. Over the same five years, prices rose by 20%. A headline says: <q>Pay hits record high.</q> What happened to the amount that typical pay can buy?',
+      options: ['It rose by about 10%', 'It rose by about 2%', 'It stayed the same', 'It fell by about 8%'],
+      answer: 3,
+      steps: [
+        'Pay rose by £3,000 on £30,000, which is 10%.',
+        'Prices rose by 20%, so you would now need £36,000 to buy what £30,000 bought before.',
+        'Pay is only £33,000, and 33 ÷ 36 is about 0.92. It buys about 8% less than it did.'
+      ],
+      takeaway: 'When you compare money across years, check what happened to prices as well.'
+    },
+    {
+      kind: 'Probability', minutes: 3,
+      tease: 'You win 60% of single games. Is best of three any better for you?',
+      question: 'You have a 60% chance of beating a friend in any single game. Each game is independent and there are no draws. You play a best of three: the first to win two games wins the match. What is your chance of winning the match?',
+      options: ['36%', 'About 65%', 'About 78%', '84%'],
+      answer: 1,
+      steps: [
+        'You can win the first two games: 0.6 × 0.6 = 0.36.',
+        'Or you can win one of the first two, lose the other, and win the third. That can happen in two orders: 2 × 0.6 × 0.4 × 0.6 = 0.288.',
+        'Add them: 0.36 + 0.288 = 0.648, or about 65%.'
+      ],
+      takeaway: 'The more games in a match, the more likely it is that the stronger player wins.'
+    },
+    {
+      kind: 'Probability', minutes: 4,
+      tease: 'Two vans, one loading bay, one hour. Will they clash?',
+      question: 'A shop has one loading bay. Two vans will each arrive at a random moment between noon and 1 pm, independently of each other. Each van needs the bay for 15 minutes from the moment it arrives. What is the chance that the second van to arrive finds the first still in the bay?',
+      options: ['1 in 8', '1 in 4', '7 in 16', '9 in 16'],
+      answer: 2,
+      steps: [
+        'Draw a square. Going across is one van’s arrival time, going up is the other’s, and every point in the square is equally likely.',
+        'The vans miss each other when their arrivals are more than 15 minutes apart. That leaves two triangles in opposite corners, each with two sides of 45 minutes.',
+        'Together the triangles make a square 45 minutes by 45 minutes, which is 3/4 × 3/4 = 9/16 of the whole.',
+        'So the chance of a clash is 1 − 9/16 = 7/16, or 7 in 16.'
+      ],
+      takeaway: 'When two things happen at random times, draw the times as a square and compare areas.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 3,
+      tease: 'Twenty foods tested, one winner. Should you believe it?',
+      question: 'Researchers test 20 foods, one at a time, to see if any of them improves memory. For a food that does nothing, each test still has a 1 in 20 chance of wrongly showing an effect. One food, beetroot, shows an effect. A headline says: <q>Beetroot boosts memory.</q> What is the strongest reason to doubt it?',
+      options: ['With 20 tests, you would expect about one false result even if no food did anything', 'A 1 in 20 chance of error means the result is certainly wrong', 'The researchers should have tested only foods that people enjoy', 'The other 19 foods must make memory worse'],
+      answer: 0,
+      steps: [
+        'Suppose none of the 20 foods does anything. Each test still has a 1 in 20 chance of a false result.',
+        '20 × 1/20 = 1, so you would expect about one food to seem to work by luck alone.',
+        'One success out of 20 is just what luck would give. Beetroot might still work, but it needs a fresh test of its own.'
+      ],
+      takeaway: 'When you hear about one striking result, ask how many other things were tried.'
+    },
+    {
+      kind: 'Estimation', minutes: 2,
+      tease: 'Eight billion people standing in one crowd. How much land do they need?',
+      question: 'Suppose 8 billion people stood together in one crowd, with 4 people on every square metre. Roughly how much land would the crowd cover?',
+      options: ['2 square kilometres', '2,000 square kilometres', '2 million square kilometres', '200 million square kilometres'],
+      answer: 1,
+      steps: [
+        '8 billion people at 4 to a square metre need 2 billion square metres.',
+        'A square kilometre is 1,000 metres by 1,000 metres, which is 1 million square metres.',
+        '2 billion ÷ 1 million = 2,000 square kilometres, a square about 45 km on each side.'
+      ],
+      takeaway: 'When you convert areas, square the conversion: 1,000 metres in a kilometre means a million square metres in a square kilometre.'
     }
   ];
 
