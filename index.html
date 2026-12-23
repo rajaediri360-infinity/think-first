@@ -1565,6 +1565,98 @@ button { font: inherit; color: inherit; }
         '2 billion ÷ 1 million = 2,000 square kilometres, a square about 45 km on each side.'
       ],
       takeaway: 'When you convert areas, square the conversion: 1,000 metres in a kilometre means a million square metres in a square kilometre.'
+    },
+    {
+      kind: 'Estimation', minutes: 2,
+      tease: 'Each blink is a split second. How much does a year of them add up to?',
+      question: 'A person blinks about 15 times a minute while awake, and is awake about 16 hours a day. Each blink closes the eyes for about a third of a second. Roughly how much time do all the blinks in a year add up to?',
+      options: ['About 3 hours', 'About 2 days', 'About 3 weeks', 'About 6 months'],
+      answer: 2,
+      steps: [
+        '15 blinks a minute for 16 hours is 15 × 60 × 16 = 14,400 blinks a day.',
+        'A third of a second each makes 4,800 seconds, or 80 minutes, a day.',
+        '80 minutes × 365 days is about 29,000 minutes, which is about 20 days, or roughly 3 weeks.'
+      ],
+      takeaway: 'Tiny amounts repeated thousands of times a day become large over a year, so multiply before you dismiss them.'
+    },
+    {
+      kind: 'Logic', minutes: 2,
+      tease: 'Three times as old now, twice as old later. How old is she?',
+      question: 'Today a mother is three times as old as her son. In 12 years’ time, she will be twice as old as him. How old is the mother now?',
+      options: ['30', '36', '42', '48'],
+      answer: 1,
+      steps: [
+        'Call the son’s age now S, so the mother is 3S.',
+        'In 12 years: 3S + 12 = 2 × (S + 12), which gives 3S + 12 = 2S + 24.',
+        'So S = 12 and the mother is 36. Check: in 12 years she is 48 and he is 24.'
+      ],
+      takeaway: 'Write each person’s age at each time with one unknown, then let the sentence become an equation.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 2,
+      tease: 'Cases tripled after screening began. Is the illness spreading?',
+      question: 'A country starts offering free screening for a slow-growing illness to everyone over 50. Over the next two years, the number of recorded cases rises from 1,000 a year to 3,000 a year. A headline says: <q>Cases triple as illness spreads.</q> What is the strongest reason to doubt the headline?',
+      options: ['A threefold rise is too large to be real', 'The rise should have been given as a percentage', 'With only 3,000 cases, the numbers are too small to compare', 'Screening finds cases that were already there but would not have been recorded before'],
+      answer: 3,
+      steps: [
+        'Recorded cases count the people who were found, not everyone who has the illness.',
+        'Screening checks people with no symptoms, so it finds cases that would have gone unrecorded before.',
+        'The count can triple even if the illness is no more common than it was.'
+      ],
+      takeaway: 'When a count jumps, ask whether more of the thing happened or more people started looking for it.'
+    },
+    {
+      kind: 'Probability', minutes: 3,
+      tease: 'A ribbon cut at random. How often is one piece at least double the other?',
+      question: 'A ribbon 1 metre long is cut at a point chosen at random along its length. What is the chance that the longer piece is at least twice as long as the shorter piece?',
+      options: ['1 in 3', '1 in 2', '2 in 3', '3 in 4'],
+      answer: 2,
+      steps: [
+        'The longer piece is at least twice the shorter one when the shorter piece is a third of a metre or less.',
+        'That happens when the cut lands within a third of a metre of either end.',
+        'Those two stretches cover a third plus a third, so 2 thirds of the ribbon: a chance of 2 in 3.'
+      ],
+      takeaway: 'For a point chosen at random along a line, find the stretches that work and add up their lengths.'
+    },
+    {
+      kind: 'Probability', minutes: 4,
+      tease: 'Start with £1, stop at £3 or nothing. How often do you reach £3?',
+      question: 'You have £1. You keep betting £1 on the toss of a fair coin: heads you win £1, tails you lose £1. You stop as soon as you have £3 or run out of money. What is the chance you end with £3?',
+      options: ['1 in 4', '1 in 3', '1 in 2', '2 in 3'],
+      answer: 1,
+      steps: [
+        'Call your chance of reaching £3 from £1 p. From £1 you must first win to reach £2, so p is half your chance from £2.',
+        'From £2, a win ends it with £3, and a loss sends you back to £1. So your chance from £2 is 1/2 + p/2.',
+        'Then p = 1/2 × (1/2 + p/2) = 1/4 + p/4, which gives 3p/4 = 1/4, so p = 1 in 3.',
+        'Quick check: a fair game keeps your average money at £1, and ending with £3 a third of the time does exactly that.'
+      ],
+      takeaway: 'In a fair game your average money never changes, so the chance of reaching a target is what you start with divided by the target.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 2,
+      tease: '9 in 10 users got better. Does the syrup work?',
+      question: 'A company surveys 2,000 people who took its cold syrup. 9 in 10 say their cold had gone within 10 days. An advert says: <q>Our syrup clears colds.</q> What is the biggest problem with the advert?',
+      options: ['Most colds clear up within 10 days or so without any treatment', 'A survey of 2,000 people is too small to tell', '9 in 10 is too high to be believable', 'The 1 in 10 who still had a cold must have been made worse'],
+      answer: 0,
+      steps: [
+        'To know whether the syrup works, you need to know what would have happened without it.',
+        'A cold usually clears up on its own within a week or two.',
+        'Without a group who took nothing, or a dummy syrup, the 9 in 10 says nothing about the syrup.'
+      ],
+      takeaway: 'Before giving a treatment the credit, ask what would have happened without it.'
+    },
+    {
+      kind: 'Logic', minutes: 3,
+      tease: 'How often does a 24-hour clock read the same both ways?',
+      question: 'A digital clock shows the time in 24-hour form, from 00:00 to 23:59. Ignoring the colon, how many times in a day does it show four digits that read the same forwards and backwards, such as 12:21?',
+      options: ['6', '12', '16', '24'],
+      answer: 2,
+      steps: [
+        'The minutes must be the hour’s two digits reversed, so each hour gives at most one such time.',
+        'The first digit of the minutes can only be 0 to 5, so the hour must end in 0 to 5.',
+        'That allows 00 to 05, 10 to 15 and 20 to 23: 6 + 6 + 4 = 16 times.'
+      ],
+      takeaway: 'When counting, fix the part with the tightest limit first and let the rest follow.'
     }
   ];
 
