@@ -1657,6 +1657,98 @@ button { font: inherit; color: inherit; }
         'That allows 00 to 05, 10 to 15 and 20 to 23: 6 + 6 + 4 = 16 times.'
       ],
       takeaway: 'When counting, fix the part with the tightest limit first and let the rest follow.'
+    },
+    {
+      kind: 'Estimation', minutes: 2,
+      tease: 'A metre cube of centimetre cubes, laid in a line. How far does it reach?',
+      question: 'A box 1 metre long, 1 metre wide and 1 metre tall is packed full of cubes 1 cm along each side. You take them all out and lay them in one straight row, each touching the next. Roughly how long is the row?',
+      options: ['10 metres', '100 metres', '1 kilometre', '10 kilometres'],
+      answer: 3,
+      steps: [
+        'Along each edge of the box, 100 small cubes fit side by side.',
+        'So the box holds 100 × 100 × 100 = 1,000,000 cubes.',
+        'A million cubes at 1 cm each make a row 1,000,000 cm long, which is 10,000 m, or 10 km.'
+      ],
+      takeaway: 'Make something 100 times bigger in every direction and it holds a million times as much.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 2,
+      tease: 'A poll puts one plan 4 points ahead. Does that make it a majority?',
+      question: 'A poll asks 1,000 voters to choose between plan A and plan B, and everyone picks one. 52% choose A and 48% choose B. The margin of error is 3 percentage points on each figure. A headline says: <q>Most voters back plan A.</q> Which statement is true?',
+      options: ['Plan A has a clear lead of 4 points', 'The poll cannot show that most voters back plan A', 'A poll of 1,000 people tells you nothing at all', 'Plan B must really be ahead'],
+      answer: 1,
+      steps: [
+        'With a margin of error of 3 points, A’s true support could be anywhere from about 49% to 55%.',
+        'Anything below 50% would mean most voters do not back A, and 49% is inside that range.',
+        'So the poll is consistent with A being ahead or behind, and the headline goes further than the data.'
+      ],
+      takeaway: 'A lead smaller than the margin of error is not a lead you can report as fact.'
+    },
+    {
+      kind: 'Logic', minutes: 2,
+      tease: 'Football, chess or neither. How many pupils do both?',
+      question: 'In a class of 30 pupils, 18 play football, 15 play chess and 5 play neither. How many pupils play both?',
+      options: ['3', '8', '10', '13'],
+      answer: 1,
+      steps: [
+        'If 5 pupils play neither, then 30 − 5 = 25 play at least one of the two.',
+        'Adding the two groups gives 18 + 15 = 33, which is 8 more than 25.',
+        'Those 8 extra are the pupils counted twice, once in each group, so 8 play both.'
+      ],
+      takeaway: 'When you add two groups together, anyone in both is counted twice, so take the overlap off once.'
+    },
+    {
+      kind: 'Spot the flaw', minutes: 3,
+      tease: 'One person moves branch and both averages go up. Did sales improve?',
+      question: 'A shop has two branches with three staff each. Monthly sales per person are £6,000, £8,000 and £10,000 in the North branch, and £2,000, £3,000 and £4,000 in the South branch. The person selling £6,000 moves to the South branch and keeps selling exactly the same amount. A report says: <q>Average sales per person rose at both branches.</q> What happened to the shop’s total monthly sales?',
+      options: ['They rose, because both averages went up', 'They rose by £1,750', 'They did not change', 'They fell'],
+      answer: 2,
+      steps: [
+        'Before the move, North averages £8,000 and South averages £3,000.',
+        'After it, North averages (8,000 + 10,000) ÷ 2 = £9,000 and South averages (2,000 + 3,000 + 4,000 + 6,000) ÷ 4 = £3,750. Both are higher.',
+        'But the same six people sell the same amounts, so the total stays at £33,000.',
+        'The person who moved was below North’s average and above South’s, which lifts both averages without anyone selling more.'
+      ],
+      takeaway: 'Averages can rise in every group just because people move between groups, so check the totals.'
+    },
+    {
+      kind: 'Probability', minutes: 4,
+      tease: 'Six rolls of a die. How many different numbers turn up?',
+      question: 'You roll a fair six-sided die six times. On average, how many different numbers do you see?',
+      options: ['About 3', 'About 4', 'About 5', '6'],
+      answer: 1,
+      steps: [
+        'Take one number, say 4. The chance it never shows in six rolls is (5/6)⁶, which is about 0.335.',
+        'So the chance that 4 shows at least once is about 1 − 0.335 = 0.665.',
+        'The same is true of each of the six numbers, so on average you see 6 × 0.665, which is about 4 different numbers.'
+      ],
+      takeaway: 'To find how many different things turn up on average, add up the chance that each one turns up at least once.'
+    },
+    {
+      kind: 'Probability', minutes: 3,
+      tease: 'Five keys, one door. How likely is it to open on the third try?',
+      question: 'You have 5 keys and only one of them opens a door. You try them one at a time in a random order, never trying the same key twice. What is the chance that the door opens on exactly the third try?',
+      options: ['1 in 5', '1 in 3', '16 in 125', '3 in 5'],
+      answer: 0,
+      steps: [
+        'The first key fails with chance 4/5, and then the second fails with chance 3/4.',
+        'With 3 keys left, the third opens the door with chance 1/3.',
+        'So the chance is 4/5 × 3/4 × 1/3 = 1/5: the right key is equally likely to be in any of the five places in your order.'
+      ],
+      takeaway: 'In a random order, the one item you want is equally likely to be in any position.'
+    },
+    {
+      kind: 'Logic', minutes: 3,
+      tease: 'Printing the page numbers takes 192 digits. How many pages is that?',
+      question: 'The pages of a book are numbered 1, 2, 3 and so on, with no page missed out. Printing all the page numbers uses 192 digits in total. How many pages does the book have?',
+      options: ['64', '96', '100', '192'],
+      answer: 2,
+      steps: [
+        'Pages 1 to 9 use one digit each: 9 digits.',
+        'Pages 10 to 99 are 90 pages with two digits each: 180 digits, so 189 so far.',
+        'That leaves 192 − 189 = 3 digits, which is exactly one three-digit page, page 100.'
+      ],
+      takeaway: 'Count in blocks that behave the same way first, then deal with what is left over.'
     }
   ];
 
